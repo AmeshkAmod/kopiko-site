@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopiko USA</title>
+    <link rel="icon" type="image/x-icon" href="\pictures\kopico.png">
+    <base href="">
+
+
+    <script src="https://kit.fontawesome.com/4cb236e86c.js" crossorigin="anonymous">
+
+
+    </script>
+
+    <style>
+
+        html{
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            height: 100%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .coffee {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .coffee h1{
+            font-family: Oswald Bold;
+        }
+
+        .coffee a:link,
+        .coffee a:visited {
+             color: rgb(255, 255, 255);
+             background-color: transparent;
+             text-decoration: none;
+        }
+
+        .coffee a:hover {
+            color: rgb(207, 78, 78);
+            text-decoration: underline;
+        }
+
+        .kopico img {
+            width: 100%;
+            height: auto;
+        }
+
+        .kopico p {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .beans
+         img {
+            width: 800px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            
+        }
+
+        .beans {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .container {
+            flex: 1;
+        }
+
+        .navheader {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+            margin-top: 20px;
+            text-decoration: none;
+        }
+
+        .navheader a:hover {
+            color: rgb(207, 78, 78);
+            text-decoration: none;
+        }
+        .dropdown {
+            display: inline-block;
+        }
+        
+        .coll {
+            cursor: pointer;
+        }
+
+        .dropdownmenu {
+            display: none;
+            position: absolute;
+            font-size: 25px;
+            margin: 10px;
+            text-align: left;
+            padding: 20px 50px 20px 5px;
+            background-color: rgb(55, 55, 55);
+        }
+
+        .dropdownmenu a {
+            display: block;
+        }
+        
+        .dropdown:hover 
+        .dropdownmenu {
+            display:block;
+        }
+
+
+        .footer {
+        background-color: black;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        }
+
+        .footer img {
+            width: 40px;
+            height: 40px;
+            margin: 0 10px;
+            padding: 20px;
+            padding-bottom:0px;
+            display: flex;
+            background-color: transparent;
+            flex-direction: column;
+
+        }
+
+        .footer a:link,
+        .footer a:visited {
+            color: rgb(255, 255, 255);
+            background-color: transparent;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: rgb(207, 78, 78);
+            background-color: transparent;
+            text-decoration: underline;
+        }
+/* 
+        .fa-solid a:hover {
+            border-radius: 100;
+            background-color: rgb(238, 244, 244);
+             text-decoration: none; */
+        /* } */
+
+        .arrow i:hover {
+            background-color: rgb(205, 205, 205);
+            color: #ed1313;
+            text-decoration: none;
+        }
+    
+        .social {
+            display: flex;
+            justify-content: center;
+            gap: 3%;
+            margin-bottom: 20px;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+<a id="top"></a>
+    <div class="container">
+
+        <header class="coffee">
+            <h1><a href="kopikousa.html">KOPIKO USA</a></h1>
+            <p>WORLD'S #1 COFFEE CANDY & COFFEE MIX</p><hr size="1px">
+            <nav class="navheader">
+                <a href="kopikousa.html">HOME</a>
+                <div class="dropdown">
+                <a href="" class="coll">COLLECTIONS</a>
+                <div class="dropdownmenu">
+                    <a href="">Candy</a>
+                    <a href="">Coffee Mix</a>
+                </div>
+                </div>
+                <a href="">SHOP</a>
+                <a href="">NEWS & UPDATES</a>
+                <a href="">ABOUT US</a>
+                <a href="">CONTACT US</a>
+            </nav>
+        </header>
+
+        <div class="kopico">
+            <img src="pictures/kopiko coffee.png" alt="KOPICO IMAGE">
+            <p>Kopiko, is the pioneer of coffee products like coffee candy and coffee mix, which has been the nation’s favorite for over 35 years and currently being exported to more than 80 countries all over the world.</p>
+        </div>
+
+        <div class="beans">
+            <p>Our products contain extract from real coffee beans from Java Island.</p>
+            <img src="pictures/coffee-Beans.webp" alt="coffee beans image">
+
+        </div>
+        
+    </div>
+         <footer class="footer">
+            <div class="social">
+                <a href=""><i class="fa-brands fa-facebook" alt="facebook image" style="color: #2473c6; font-size: 50px;"></i></a>
+                <a href=""><i class="fa-brands fa-instagram" alt="instagram image" style="color: #e20887; font-size: 50px;"></i></a>
+                <a href=""><i class="fa-brands fa-linkedin" alt="linkedin image" style="color: blue; font-size: 50px;"></i></a>
+                <a href=""><i class="fa-brands fa-youtube" alt="youtube image" style="color: crimson; font-size: 50px;"></i></a>
+            </div>
+                <span  class ="arrow">
+                    <a href="#top"> <i class="fa-solid fa-angle-up" alt="scroll up" style="position: fixed;  font-size: 50px;  border-radius: 70%; right: 40px;bottom: 40px;"></i></a>
+                </span>
+            <p> Copyright © 2025 <a href="https://kopikousa.com">KOPIKO USA </a>| Signify Dark by WEN Themes</p>
+            
+        </footer>
+
+</body>
+</html>
